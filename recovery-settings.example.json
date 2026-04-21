@@ -1,0 +1,13 @@
+{
+  "mode": "spamblock_texts",
+  "targets": [
+    "+10000000011",
+    "+10000000012"
+  ],
+  "settings": {
+    "threads": 1,
+    "use_anticaptcha": true,
+    "use_playwright": true,
+    "typing_simulation": true
+  }
+}
